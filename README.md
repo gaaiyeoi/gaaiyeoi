@@ -37,12 +37,3 @@ BIFF Scheduler        # biff.lcandy.co 的说明页
 ```
 
 [`Change Yab App Icon`](https://gist.github.com/gaaiyeoi/7d958cfd28eeccce5bbb73bdde110e26) · [`BIFF Scheduler`](https://gist.github.com/gaaiyeoi/29a99a22b056fd74b8a1cc320e4174c9)
-
-## `~/.contact`
-
-```bash
-$ gh api users/gaaiyeoi --jq '.company'
-Guangdong University of Technology
-```
-
-<sub>写的东西都在这台机器上跑过：图标换了、片单排了、字幕压了。</sub>
