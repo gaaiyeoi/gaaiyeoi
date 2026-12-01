@@ -37,9 +37,10 @@ open https://biff.lcandy.co
 Yab 浏览器 17 个图标替换命令，含默认没解锁的那些。换一次图标是这样：
 
 ```sh
-Y=dev.serafim.fast; killall yab; sleep 1
-defaults write $Y appearance.appIcon.unlocked.01-prismatic-frost -bool true
-defaults write $Y appearance.appIcon -string 01-prismatic-frost
+Y=dev.serafim.fast; n=01-prismatic-frost
+killall yab; sleep 1
+defaults write $Y appearance.appIcon.unlocked.$n -bool true
+defaults write $Y appearance.appIcon -string $n
 open -a Yab
 ```
 
@@ -58,7 +59,7 @@ gh release download -R gaaiyeoi/sanyuan-anki -p '*.apkg'
 Linglass 的增量改造版：AI 翻译、桌面字幕浮窗、手机字幕屏。
 
 ```sh
-gh release download -R gaaiyeoi/Linglass-Pro -p '*installer.zip'
+gh release download -R gaaiyeoi/Linglass-Pro -p '*zip'
 ```
 
 ## `~/gists`
