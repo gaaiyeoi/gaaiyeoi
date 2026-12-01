@@ -22,7 +22,7 @@
   </text>
 
   <!-- identity -->
-  <text x="24" y="104" xml:space="preserve" class="mono" font-weight="600" font-size="26" fill="currentColor">Jiarui Rao<tspan class="dim" font-weight="400" font-size="15">  ·  gaaiyeoi  ·  student @ GDUT</tspan></text>
+  <text x="24" y="104" xml:space="preserve" class="mono" font-weight="600" font-size="26" fill="currentColor">gaaiyeoi<tspan class="dim" font-weight="400" font-size="15">  ·  student @ GDUT</tspan></text>
 
   <!-- key-value block with inline cursor -->
   <g class="mono" font-size="13" fill="currentColor">
