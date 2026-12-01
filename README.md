@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img src="assets/banner-dark.svg" alt="gaaiyeoi@github — terminal" width="880">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg?v=2">
+    <img src="assets/banner-dark.svg?v=2" alt="gaaiyeoi@github — terminal" width="880">
   </picture>
 </p>
 
