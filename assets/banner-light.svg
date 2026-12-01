@@ -26,7 +26,7 @@
 
   <!-- key-value block with inline cursor -->
   <g class="mono" font-size="13" fill="currentColor">
-    <text x="24" y="136"><tspan class="brass">stack</tspan> <tspan class="dim">→</tspan> TypeScript · Python · C#</text>
+    <text x="24" y="136"><tspan class="brass">stack</tspan> <tspan class="dim">→</tspan> TypeScript · Python · JavaScript</text>
     <text x="24" y="158"><tspan class="brass">now  </tspan> <tspan class="dim">→</tspan> shaders, schedulers, subtitles<tspan class="accent" dx="4">_</tspan></text>
   </g>
 </svg>
